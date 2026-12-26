@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <title id="title">SHIKONGXINGWEN — AI Engineer</title>
+  <desc id="desc">Swiss typographic poster for 时空星文, AI engineer focused on agent systems, toolchains, and model integration.</desc>
+  <rect x="0.5" y="0.5" width="1199" height="679" fill="#F3F1EB" stroke="#D6D2C8"/>
+  <text x="70" y="42" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#111111" letter-spacing="1">SHIKONGXINGWEN</text>
+  <text x="292" y="42" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="400" fill="#6B6963">—  AI ENGINEERING PROFILE</text>
+  <text x="1130" y="42" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#111111" text-anchor="end" letter-spacing="1">INDEX / 01</text>
+  <line x1="70" y1="64" x2="1130" y2="64" stroke="#111111" stroke-width="2" stroke-linecap="butt"/>
+  <text x="66" y="296" font-family="'Helvetica Neue', Helvetica, 'Nimbus Sans', Arial, 'Liberation Sans', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="236" font-weight="700" fill="#111111" letter-spacing="-6">AI</text>
+  <text x="66" y="432" font-family="'Helvetica Neue', Helvetica, 'Nimbus Sans', Arial, 'Liberation Sans', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="132" font-weight="700" fill="#111111" letter-spacing="-4">ENGINEER</text>
+  <circle cx="990" cy="242" r="140" fill="#E1251B"/>
+  <line x1="850" y1="242" x2="1130" y2="242" stroke="#111111" stroke-width="8" stroke-linecap="butt"/>
+  <circle cx="990" cy="242" r="92" fill="none" stroke="#111111" stroke-width="26"/>
+  <rect x="954" y="206" width="72" height="72" fill="#F3F1EB"/>
+  <rect x="70" y="452" width="56" height="8" fill="#E1251B"/>
+  <line x1="126" y1="456" x2="760" y2="456" stroke="#CCC8BE" stroke-width="1.5" stroke-linecap="butt"/>
+  <text x="70" y="518" font-family="'Helvetica Neue', Helvetica, 'Nimbus Sans', Arial, 'Liberation Sans', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" fill="#111111">时空星文</text>
+  <text x="224" y="518" font-family="'Helvetica Neue', Helvetica, 'Nimbus Sans', Arial, 'Liberation Sans', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="400" fill="#6B6963">/</text>
+  <text x="254" y="518" font-family="'Helvetica Neue', Helvetica, 'Nimbus Sans', Arial, 'Liberation Sans', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="31" font-weight="700" fill="#111111" letter-spacing="-0.5">SHIKONGXINGWEN</text>
+  <text x="70" y="562" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="18" font-weight="400" fill="#111111">AGENT SYSTEMS · TOOLCHAINS · MODEL INTEGRATION</text>
+  <text x="70" y="606" font-family="'Helvetica Neue', Helvetica, 'Nimbus Sans', Arial, 'Liberation Sans', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" fill="#111111">智能体与工具链 · 模型接入与推理工程</text>
+  <line x1="850" y1="456" x2="1130" y2="456" stroke="#111111" stroke-width="2" stroke-linecap="butt"/>
+  <text x="850" y="494" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="18" font-weight="700" fill="#E1251B">01</text>
+  <text x="900" y="494" font-family="'Helvetica Neue', Helvetica, 'Nimbus Sans', Arial, 'Liberation Sans', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#111111">AGENT SYSTEMS</text>
+  <line x1="850" y1="510" x2="1130" y2="510" stroke="#CCC8BE" stroke-width="1.5" stroke-linecap="butt"/>
+  <text x="850" y="550" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="18" font-weight="700" fill="#111111">02</text>
+  <text x="900" y="550" font-family="'Helvetica Neue', Helvetica, 'Nimbus Sans', Arial, 'Liberation Sans', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#111111">TOOLCHAINS</text>
+  <line x1="850" y1="566" x2="1130" y2="566" stroke="#CCC8BE" stroke-width="1.5" stroke-linecap="butt"/>
+  <text x="850" y="606" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="18" font-weight="700" fill="#111111">03</text>
+  <text x="900" y="606" font-family="'Helvetica Neue', Helvetica, 'Nimbus Sans', Arial, 'Liberation Sans', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#111111">INFERENCE</text>
+  <line x1="70" y1="640" x2="1130" y2="640" stroke="#111111" stroke-width="1.5" stroke-linecap="butt"/>
+  <text x="70" y="664" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#6B6963">PYTHON / TYPESCRIPT / MCP</text>
+  <text x="1130" y="664" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" font-weight="400" fill="#6B6963" text-anchor="end">12-COLUMN GRID · 70 / 20 MODULUS</text>
+</svg>
